@@ -1,0 +1,14 @@
+{
+  "name": "kelebek-sinav-yonetimi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Yerel, tek kullanıcılı Kelebek sınav yönetimi",
+  "scripts": {
+    "test": "node engine-test.mjs && node seat-test.mjs && node report-test.mjs test-output && node session-import-test.mjs test-output/session-import.xlsx && node branch-test.mjs test-output/fixture.json && node archive-test.mjs test-output/fixture.json && node release-test.mjs",
+    "start": "python -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

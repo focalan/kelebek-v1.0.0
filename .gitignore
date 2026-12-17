@@ -1,0 +1,28 @@
+# Keep real student data out of the public source repository.
+*.xlsx
+*.xls
+*.csv
+*-[Yy]edek*.json
+kelebek-yedek-*.json
+/data/
+/backups/
+
+# Generated examination outputs may contain student information.
+kelebek-raporlar-*
+*.pdf
+
+# Generated synthetic test output
+test-output/
+
+# Public blank session template (no real student data)
+!kelebek-oturum-sablonu.xlsx
+
+# Local tooling and credentials
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+*demo-yedek-*.json
+__pycache__/
+.DS_Store
